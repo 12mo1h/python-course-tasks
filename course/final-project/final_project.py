@@ -4,8 +4,9 @@
 import numpy as np              # مكتبة العمليات الحسابية
 import pandas as pd             # مكتبة معالجة البيانات
 import matplotlib.pyplot as plt # مكتبة الرسم البياني
+from pathlib import Path
 
-data = pd.read_csv("./python course/student_score.csv")
+data = pd.read_csv(Path(__file__).resolve().parent.parent / "files" / "student_score.csv")
 print(data.head())
 print("\nMissing Values:")
 print(data.isnull().sum())
