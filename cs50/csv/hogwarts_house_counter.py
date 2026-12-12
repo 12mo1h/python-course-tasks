@@ -12,7 +12,7 @@ houses = {
 with open(Path(__file__).resolve().parent / 'hogwarts.csv', mode='r', encoding='utf-8')as file:
     reader = csv.DictReader(file)
     for row in reader:
-        house = row['House']  # افترض أن العمود الثاني يحتوي على أسماء البيوت
+        house = row['House']  # عمود House فيه اسم البيت
         if house in houses:
             houses[house] += 1
 #طباعة النتائج

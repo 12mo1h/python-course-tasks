@@ -1,10 +1,10 @@
 #mohamed ashraf salah
 #1-class and object
-class book:
+class Book:
     def __init__(self, title, author, isbn, available=True):    
         self.title = title
         self.author = author
-        self.isbn = isbn
+        self.__isbn = isbn   # private: use get_isbn / set_isbn
         self.available = available
 #3-Encapsulation
     def get_isbn(self):
@@ -20,7 +20,7 @@ class book:
 class Member:
     def __init__(self, name, membership_id):
         self.name = name
-        self.member_id = membership_id
+        self.__membership_id = membership_id   # private
         self.borrowed_books = []
 
     def get_membership_id(self):
@@ -52,7 +52,7 @@ class StaffMember(Member):
         self.staff_id = staff_id
 
     def add_book(self, library, title, author, isbn):
-        new_book = book(title, author, isbn)
+        new_book = Book(title, author, isbn)
         library.books.append(new_book)
         print(f"Staff {self.name} added book '{title}' to the library.")
 
@@ -63,8 +63,8 @@ class Library:
   
     def show_books(self):
         print("\nLibrary Books:")
-        for book in self.books:
-            book.display_info()
+        for item in self.books:
+            item.display_info()
 
 library = Library()
 

@@ -1,4 +1,4 @@
-#mohamed ashrtaf salah
+#mohamed ashraf salah
 # final project
 # مكتبات
 import numpy as np              # مكتبة العمليات الحسابية
@@ -55,8 +55,8 @@ print("Mean Squared Error (MSE):", mse)
 print("R-Squared (R²):", r2)
 
 
-plt.scatter(X, y, color="blue")
-plt.plot(X, model.predict(X), color="red")
+plt.scatter(X, y, color="blue", label="Actual scores")
+plt.plot(X, model.predict(X), color="red", label="Regression line")
 plt.title("Linear Regression - Student Score Prediction")
 plt.xlabel("Hours Studied")
 plt.ylabel("Score")

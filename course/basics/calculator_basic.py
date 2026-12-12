@@ -16,3 +16,9 @@ def calculator(a, b, operation):
             return "Error: Division by zero"
     else:
         return "Error: Invalid operation"
+
+
+if __name__ == "__main__":
+    print(calculator(10, 5, "add"))       # 15
+    print(calculator(10, 5, "divide"))    # 2.0
+    print(calculator(10, 0, "divide"))    # Error: Division by zero

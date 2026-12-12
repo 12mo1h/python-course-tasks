@@ -11,3 +11,11 @@ def is_prime(n):
             return False
 
     return True
+
+
+if __name__ == "__main__":
+    number = int(input("Enter a number: "))
+    if is_prime(number):
+        print(number, "is prime")
+    else:
+        print(number, "is not prime")

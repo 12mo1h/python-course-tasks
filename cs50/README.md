@@ -1,14 +1,12 @@
-# CS50 Python Practice
+# CS50 Practice
 
-This repository contains my solutions and practice files from the CS50 course.
+Practice files from Harvard's CS50 course.
 
-## Topics Covered
-- Python basics
-- Problem solving
-- Loops and conditions
-- Functions
-- File handling
-- Small experiments and practice scripts
+| File | What it does |
+|---|---|
+| `basics/mario_dots.py` | Prints a square of dots with loops |
+| `csv/hogwarts_house_counter.py` | Reads `hogwarts.csv` and counts the students in each house |
+| `utilities/qrcode_generator.py` | Makes a QR code image for a link |
+| `utilities/text_to_speech.py` | Reads out any sentence you type |
 
-## Notes
-These files are part of my learning journey through CS50 and represent hands-on practice rather than final projects.
+Run any file with `python <path>`. The utilities need `pip install qrcode[pil] pyttsx3`.

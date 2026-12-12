@@ -9,13 +9,13 @@ All my Python practice in one place: the code I wrote while learning, from the f
 |---|---|
 | `basics/` | Mario pyramid with loops |
 | `csv/` | Counting Hogwarts houses from a CSV file |
-| `utilities/` | QR code generator, text-to-speech |
+| `utilities/` | QR code generator, text to speech |
 
 ### [`course/`](course) — Python course tasks
 | Folder | What it is |
 |---|---|
-| `basics/` | Calculator, budget calculator, prime checker, conditions |
-| `functions/` | Searching dictionaries, student grades |
+| `basics/` | Calculator, budget calculator, prime checker, multiples, conditions |
+| `functions/` | Contact search, student grades |
 | `files/` | Reading a CSV of student scores |
 | `numpy/` | Array operations |
 | `matplotlib/` | Weekly temperature plot |
